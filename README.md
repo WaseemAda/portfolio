@@ -2,7 +2,6 @@
 
 GitHub Pages URL: <https://waseemada.github.io/portfolio/>
 
-This portfolio is the HTML submission for Web and App Development, Assignment 1.5 (My Portfolio III).
 
 | Page | Contents |
 | --- | --- |
